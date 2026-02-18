@@ -275,8 +275,8 @@ This project is licensed under the ISC License.
 
 ## 👤 Author
 
-**Naila Salim**
-- GitHub: [@Nailasalim](https://github.com/Nailasalim)
+**Joel Paul John**
+- GitHub: [@JoelPaulJohn](https://github.com/JoelPaulJohn)
 
 ## 🙏 Acknowledgments
 
